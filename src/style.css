@@ -1,0 +1,31 @@
+:root { color-scheme: light dark; --bg:#f3f5f4; --card:#fff; --ink:#17211f; --muted:#5d6b68; --line:#dde3e1; --accent:#0f6b5c; --on:#fff;
+  font-family: system-ui, 'Segoe UI', sans-serif; line-height: 1.6; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0f1514; --card:#18201f; --ink:#e8eeec; --muted:#9aaba7; --line:#2a3634; --accent:#5cc7b2; --on:#08201b; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); }
+main { max-width: 40rem; margin: auto; padding: 0 1rem 3rem; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 0; }
+h1 { margin: 0; font-size: 1.6rem; letter-spacing: -.02em; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+h1 a { color: inherit; text-decoration: none; }
+article, .panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.25rem; margin-bottom: 1.25rem; }
+h2 { margin: 0 0 .75rem; font-size: 1.3rem; line-height: 1.3; }
+img, video, iframe { display: block; width: 100%; border: 0; border-radius: 10px; }
+img, video { height: auto; max-height: 28rem; object-fit: contain; background: var(--bg); }
+iframe { aspect-ratio: 16/9; }
+p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.row { display: flex; flex-wrap: wrap; gap: .5rem; }
+form { display: grid; gap: .6rem; }
+details { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .75rem; }
+summary { cursor: pointer; color: var(--muted); }
+details p { margin: .6rem 0; }
+details form { margin-top: .75rem; }
+input, textarea, select, button { font: inherit; color: inherit; border: 1px solid var(--line); border-radius: 8px; padding: .5rem .8rem; background: var(--card); }
+input, textarea, select { width: 100%; }
+textarea { resize: vertical; }
+button { cursor: pointer; font-weight: 600; }
+button:hover { border-color: var(--accent); }
+button:disabled { opacity: .5; cursor: default; }
+form button, button[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: var(--on); }
+form button[type=button] { background: var(--card); color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
